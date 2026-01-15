@@ -151,6 +151,7 @@ img {
     border: #F9FAF8 2px solid;
     padding: 6px 22px;
     color: #F9FAF8;
+    cursor: pointer;
 }
 
 .big-container {
